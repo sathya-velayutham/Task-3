@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parent Child Container</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        body
+        {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;        
+            align-items: center;
+        }
+
+        .main{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .h2{
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+
+        /* Parent Container */
+        .parent {
+            width: 500px;
+            height: 500px;
+            background-color: rgb(91, 245, 104);
+            position: relative;
+           
+        }
+
+        /* Child Container */
+        .child {
+            width: 120px;
+            height: 120px;
+            position: absolute;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* Top Left */
+        .child1 {
+            background-color: rgb(138, 210, 238);
+            top: 20px;
+            left: 20px;
+        }
+
+        /* Top Right */
+        .child2 {
+            background-color: rgb(172, 34, 165);
+            top: 20px;
+            right: 20px;
+        }
+
+        /* Bottom Left */
+        .child3 {
+            background-color: rgb(223, 211, 48);
+            bottom: 20px;
+            left: 20px;
+        }
+
+        /* Bottom Right */
+        .child4 {
+            background-color: rgb(10, 168, 102);
+            bottom: 20px;
+            right: 20px;
+        }
+
+        /* Center */
+        .child5 {
+            background-color: rgb(224, 44, 134);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="main" align="center">
+    <h2> Parent Container </h2>
+
+    <div class="parent">
+
+        <div class="child child1">1</div>
+        <div class="child child2">2</div>
+        <div class="child child3">3</div>
+        <div class="child child4">4</div>
+        <div class="child child5">5</div>
+
+    </div>
+    </div>
+
+</body>
+</html>
